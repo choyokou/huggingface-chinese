@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hugging Face 中文汉化插件</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Hugging Face 中文汉化插件</h1>
+    <p class="description">本地汉化 huggingface.co 的菜单、按钮、筛选器和提示语。</p>
+
+    <label class="row">
+      <span>
+        <strong>启用汉化</strong>
+        <small>关闭后会恢复当前页面已替换的文本</small>
+      </span>
+      <input id="hfcn_enabled" type="checkbox">
+    </label>
+
+    <label class="row">
+      <span>
+        <strong>翻译提示属性</strong>
+        <small>包含搜索框占位符、按钮标题和 aria 标签</small>
+      </span>
+      <input id="hfcn_translate_attributes" type="checkbox">
+    </label>
+
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
